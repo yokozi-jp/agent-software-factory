@@ -325,7 +325,7 @@ catalogs:
       version: 10.6.7
     hono:
       specifier: ^4.13.13
-      version: 4.13.19
+      version: 4.13.26
     i18next:
       specifier: ^27.0.0
       version: 27.2.2
@@ -512,13 +512,13 @@ importers:
         version: link:../../packages/telemetry
       '@hono/node-server':
         specifier: 'catalog:'
-        version: 2.1.9(hono@4.13.19)
+        version: 2.1.9(hono@4.13.26)
       '@hono/otel':
         specifier: 'catalog:'
-        version: 1.3.0(hono@4.13.19)
+        version: 1.3.0(hono@4.13.26)
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.3(hono@4.13.19)(zod@4.6.7)
+        version: 1.6.3(hono@4.13.26)(zod@4.6.7)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.26(@opentelemetry/api@1.10.0)(pg@8.23.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@5.1.0)
@@ -527,7 +527,7 @@ importers:
         version: 4.1.4
       hono:
         specifier: 'catalog:'
-        version: 4.13.19
+        version: 4.13.26
       kysely:
         specifier: 'catalog:'
         version: 0.29.9
@@ -543,7 +543,7 @@ importers:
     devDependencies:
       '@hono/vite-dev-server':
         specifier: 'catalog:'
-        version: 0.26.1(hono@4.13.19)
+        version: 0.26.1(hono@4.13.26)
       '@opentelemetry/api':
         specifier: 'catalog:'
         version: 1.10.0
@@ -597,7 +597,7 @@ importers:
         version: 1.7.26(@opentelemetry/api@1.10.0)(pg@8.23.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@5.1.0)
       hono:
         specifier: 'catalog:'
-        version: 4.13.19
+        version: 4.13.26
       i18next:
         specifier: 'catalog:'
         version: 27.2.2(typescript@7.0.2)
@@ -772,7 +772,7 @@ importers:
         version: link:../shared-kernel
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.3(hono@4.13.19)(zod@4.6.7)
+        version: 1.6.3(hono@4.13.26)(zod@4.6.7)
       effect:
         specifier: 'catalog:'
         version: 4.1.4
@@ -1000,7 +1000,7 @@ importers:
     dependencies:
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.3(hono@4.13.19)(zod@4.6.7)
+        version: 1.6.3(hono@4.13.26)(zod@4.6.7)
       '@opentelemetry/api':
         specifier: 'catalog:'
         version: 1.10.0
@@ -1009,7 +1009,7 @@ importers:
         version: 4.1.4
       hono:
         specifier: 'catalog:'
-        version: 4.13.19
+        version: 4.13.26
       kysely:
         specifier: 'catalog:'
         version: 0.29.9
@@ -6141,8 +6141,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.19:
-    resolution: {integrity: sha512-KmXvQAXwcAHV+muzbIwoJ23niEB5nMoDVr9WcRkU8mvjUECm/1+7v4Jgp7P7a+H6MLFrh+vXrGonGrGS+RQfkA==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hookified@1.15.1:
@@ -9919,33 +9919,33 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@hono/node-server@2.1.9(hono@4.13.19)':
+  '@hono/node-server@2.1.9(hono@4.13.26)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.26
 
-  '@hono/otel@1.3.0(hono@4.13.19)':
+  '@hono/otel@1.3.0(hono@4.13.26)':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/semantic-conventions': 1.45.0
-      hono: 4.13.19
+      hono: 4.13.26
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.19)':
+  '@hono/vite-dev-server@0.26.1(hono@4.13.26)':
     dependencies:
-      '@hono/node-server': 2.1.9(hono@4.13.19)
-      hono: 4.13.19
+      '@hono/node-server': 2.1.9(hono@4.13.26)
+      hono: 4.13.26
       minimatch: 11.0.9
 
-  '@hono/zod-openapi@1.6.3(hono@4.13.19)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.3(hono@4.13.26)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.19)(zod@4.6.7)
-      hono: 4.13.19
+      '@hono/zod-validator': 0.9.1(hono@4.13.26)(zod@4.6.7)
+      hono: 4.13.26
       openapi3-ts: 4.6.2
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.19)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.26)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.26
       zod: 4.6.7
 
   '@humanfs/core@0.19.2':
@@ -13062,7 +13062,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.19: {}
+  hono@4.13.26: {}
 
   hookified@1.15.1: {}
 
