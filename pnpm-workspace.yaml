@@ -37,7 +37,7 @@ catalog:
   react-dom: ^19.3.1
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@1.6.0
-  vite-plus: 1.6.0
+  vite-plus: 1.12.0
   markdownlint-cli2: 0.24.1
   jscpd: 5.4.3
   "@iwe-org/iwe": 0.33.0
